@@ -30,7 +30,7 @@ OperationAsync().ConfigureAwait(false);
 > When you provide internal APIs you schould use `ConfigureAwait(false)` to avoid DeadLocks.
 > Do not provide sync & async APIs it is not worth the effort and leads into code redundancy. First think about the benefit providing different kinds of APIs.
 
-## Simulate SynchronizationContex in UnitTest
+## Simulate SynchronizationContext in UnitTest
 
 ```csharp
 SynchronizationContext.SetSynchronizationContext(new DispatcherSynchronizationContext());
