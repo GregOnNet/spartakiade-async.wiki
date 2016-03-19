@@ -17,3 +17,11 @@ catch(InvalidOperationxception e)
 }
 info.Throw();
 ```
+
+## Context capturing
+
+You are allowed to turn off the context capturing in a async execution contex.
+
+```csharp
+OperationAsync().ConfigureAwait(false);
+```
