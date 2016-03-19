@@ -59,6 +59,7 @@ public static void Main()
 
 * Use `async Task` instead of `async void`
 * Use `ConfigureAwait(false)` for internal libraries
+* Don't think in Threads, we just work with `Tasks`
 * Return _hot Tasks_ instead of _cold Tasks_ meaning that the returned Task is already running (best practise).
 * Async all the way, dont mex blocking and asynchronous Code
 
