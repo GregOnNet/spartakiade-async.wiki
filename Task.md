@@ -5,7 +5,7 @@ Use `Task.Run()` only for CPU-bound operations
 
 Get exception from an async operation.
 
-```
+```csharp
 ExceptionDispatchIfno info;
 try
 {
