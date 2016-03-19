@@ -45,3 +45,12 @@ public async Task Operation()
   return Task.CompletedTask
 }
 ```
+
+## Run async in sync context (eg. Console)
+
+```csharp
+public static void Main()
+{
+  AsyncOperation.GetAwaiter().GetResult();
+}
+```
