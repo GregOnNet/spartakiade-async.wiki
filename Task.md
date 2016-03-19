@@ -15,6 +15,7 @@ catch(InvalidOperationxception e)
 {
   info = ExceptionDispatchInfo.Capture(e)
 }
+
 info.Throw();
 ```
 
@@ -24,4 +25,11 @@ You are allowed to turn off the context capturing in a async execution contex.
 
 ```csharp
 OperationAsync().ConfigureAwait(false);
+```
+
+
+## Simulate SynchronizationContex in UnitTest
+
+```csharp
+SynchronizationContext.SetSynchronizationContext(new DispatcherSynchronizationContext());
 ```
