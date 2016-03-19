@@ -36,3 +36,19 @@ Therefor the problem must be able to be splitted into seperate Tasks.
 A contnuation is a follow up task to another ansync operation.
 This task is not forced to run instantly after completing the previous task.
 A continuation represents a relation between to async operations.
+
+
+```csharp
+static async task IoBoundMethod() 
+{
+  using(var stream ...)
+  using(var writer...)
+  {
+    await writer.WritLineAsync("42");
+    // continuation
+    writer.close();
+    stream.close()
+  }
+}
+
+```
