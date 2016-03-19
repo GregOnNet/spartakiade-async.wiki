@@ -54,3 +54,15 @@ public static void Main()
   AsyncOperation().GetAwaiter().GetResult();
 }
 ```
+
+## Recap
+
+* Use `async Task` instead of `async void`
+* Use `ConfigureAwait(false)` for internal libraries
+* Return _hot Tasks_ instead of _cold Tasks_ meaning that the returned Task is already running (best practise).
+* Async all the way, dont mex blocking and asynchronous Code
+
+## Message Pump
+
+A `message pump` gets messages from a queue and pushes them to our logic.
+
