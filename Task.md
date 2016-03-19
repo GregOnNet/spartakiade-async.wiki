@@ -1,3 +1,9 @@
+## await
+
+Calling `await` means that at this point the Thread is free to do anything else until the Task returns it's result.
+
+## Task.Run()
+
 Use `Task.Run()` only for CPU-bound operations
 `Task.Run()` uses the system's thread pool.
 
