@@ -51,6 +51,6 @@ public async Task Operation()
 ```csharp
 public static void Main()
 {
-  AsyncOperation.GetAwaiter().GetResult();
+  AsyncOperation().GetAwaiter().GetResult();
 }
 ```
