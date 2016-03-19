@@ -1,0 +1,1 @@
+A semaphore (represented in .NET by `SemaphoreSlim`)enables us to limit the number of concurrent requests.
